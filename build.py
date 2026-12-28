@@ -9,7 +9,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SOURCE = ROOT / "src" / "bepixeled-sans.bdf"
+SOURCE = ROOT / "src" / "bepixeled-sans.kbitx"
 OUTPUT = ROOT / "build" / "bepixeled-sans.ttf"
 JAR = ROOT / "tools" / "BitsNPicas.jar"
 JAR_URL = "https://github.com/kreativekorp/bitsnpicas/releases/download/v2.2.2/BitsNPicas.jar"

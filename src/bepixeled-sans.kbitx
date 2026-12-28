@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE kbits PUBLIC "-//Kreative//DTD BitsNPicasBitmap 1.0//EN" "http://www.kreativekorp.com/dtd/kbitx.dtd">
+<kbits>
+<prop id="emAscent" value="9"/>
+<prop id="emDescent" value="2"/>
+<prop id="lineAscent" value="9"/>
+<prop id="lineDescent" value="2"/>
+<prop id="lineGap" value="0"/>
+<prop id="xHeight" value="5"/>
+<prop id="capHeight" value="7"/>
+<prop id="newGlyphWidth" value="5"/>
+<name id="0" value="Copyright (c) 2026 Veritaware"/>
+<name id="1" value="Bepixeled Sans"/>
+<name id="2" value="Regular"/>
+<name id="4" value="Bepixeled Sans Regular"/>
+<name id="5" value="0.1"/>
+<name id="6" value="Bepixeled Sans Regular"/>
+<name id="8" value="Veritaware"/>
+<name id="9" value="Nidrax"/>
+<name id="11" value="https://github.com/veritaware/Bepixeled-sans"/>
+<name id="12" value="https://github.com/nidrax"/>
+<name id="13" value="OFL-1.1 license"/>
+<name id="14" value="https://github.com/veritaware/Bepixeled-sans/blob/trunk/LICENSE"/>
+<name id="16" value="Bepixeled Sans"/>
+<name id="17" value="Regular"/>
+<name id="18" value="Bepixeled Sans Regular"/>
+<name id="21" value="Bepixeled Sans"/>
+<name id="22" value="Regular"/>
+<g u="32" x="0" y="0" w="3" d="AAA"/>
+<g u="33" x="0" y="7" w="2" d="BwFFwgD/"/>
+<g u="34" x="0" y="7" w="4" d="AgPC/wBCwgD/"/>
+<g u="35" x="0" y="7" w="6" d="BwXEAP8A/wLE/wD/AEXFAP8A/wBFxAD/AP8CxP8A/wA"/>
+<g u="36" x="0" y="8" w="5" d="CQUCQQNDxQD/AP8AQsIA/wNDA8L/AELFAP8A/wBDA0EC"/>
+<g u="37" x="0" y="7" w="6" d="BwVCAkMCQQNBA0EDQQNBAkMCQg"/>
+<g u="38" x="0" y="7" w="5" d="BwQBQsIA/wPD/wD/AkTGAP8A/wD/AkM"/>
+<g u="39" x="0" y="7" w="2" d="AgFC"/>
+<g u="40" x="0" y="7" w="3" d="BwIBQsgA/wD/AP8A/wJB"/>
+<g u="41" x="0" y="7" w="3" d="BwJBAsj/AP8A/wD/AEIB"/>
+<g u="42" x="0" y="7" w="4" d="AwPJ/wD/AP8A/wD/"/>
+<g u="43" x="0" y="5" w="4" d="AwPDAP8AQ8MA/wA"/>
+<g u="44" x="0" y="1" w="2" d="AgFC"/>
+<g u="45" x="0" y="4" w="4" d="AQND"/>
+<g u="46" x="0" y="1" w="2" d="AQFB"/>
+<g u="47" x="0" y="7" w="4" d="BwMCQQLD/wD/AkECw/8A/wJBAg"/>
+<g u="48" x="0" y="7" w="5" d="BwQBQsIA/wJCAUQBQgJCAsL/AEIB"/>
+<g u="49" x="0" y="7" w="4" d="BwPDAP8AQgJBAkECQQLC/wBD"/>
+<g u="50" x="0" y="7" w="5" d="BwQBQsIA/wJBA0ECQQJBAkEDRA"/>
+<g u="51" x="0" y="7" w="5" d="BwQBQsIA/wJBA8L/AEIEQgLC/wBCAQ"/>
+<g u="52" x="0" y="7" w="5" d="BwQCQQJBAsT/AP8ARAJBA0EDwv8A"/>
+<g u="53" x="0" y="7" w="5" d="BwRFA0MEQQNCAsL/AEIB"/>
+<g u="54" x="0" y="7" w="5" d="BwQBQsIA/wJCA0PCAP8CQgLC/wBCAQ"/>
+<g u="55" x="0" y="7" w="5" d="BwREA0EDQQJBAkEDQQNBAg"/>
+<g u="56" x="0" y="7" w="5" d="BwQBQsIA/wJCAsL/AELCAP8CQgLC/wBCAQ"/>
+<g u="57" x="0" y="7" w="5" d="BwQBQsIA/wJCAsL/AEMDQgLC/wBCAQ"/>
+<g u="58" x="0" y="4" w="2" d="BAFBAkE"/>
+<g u="59" x="0" y="4" w="2" d="BQFBAkI"/>
+<g u="60" x="0" y="6" w="4" d="BQMCxf8A/wD/A0EDQQ"/>
+<g u="61" x="0" y="5" w="4" d="AwNDA0M"/>
+<g u="62" x="0" y="6" w="4" d="BQNBA0EDxf8A/wD/Ag"/>
+<g u="63" x="0" y="7" w="5" d="BwQBQsIA/wJBA0ECQQJBB0EC"/>
+<g u="64" x="0" y="7" w="5" d="BwQBQsIA/wJCAUQBQgFDBEIB"/>
+<g u="65" x="0" y="7" w="5" d="BwQBQsIA/wJCAkYCQgJCAkE"/>
+<g u="66" x="0" y="7" w="5" d="BwRDwgD/AkICRMIA/wJCAkQB"/>
+<g u="67" x="0" y="7" w="5" d="BwQBQsIA/wJCA0EDQQNBAsL/AEIB"/>
+<g u="68" x="0" y="7" w="5" d="BwRDwgD/AkICQgJCAkICRAE"/>
+<g u="69" x="0" y="7" w="5" d="BwRFA0EDQ8IA/wNBA0Q"/>
+<g u="70" x="0" y="7" w="5" d="BwRFA0EDQ8IA/wNBA0ED"/>
+<g u="71" x="0" y="7" w="5" d="BwQBQsIA/wJCA8L/AEMCQgLC/wBCAQ"/>
+<g u="72" x="0" y="7" w="5" d="BwRBAkICQgJGAkICQgJB"/>
+<g u="73" x="0" y="7" w="4" d="BwNDwgD/AkECQQJBAsL/AEM"/>
+<g u="74" x="0" y="7" w="4" d="BwNDAkECQQJBAkLFAP8A/wA"/>
+<g u="75" x="0" y="7" w="5" d="BwRBAkICQsMA/wBCAsX/AP8A/wJCAkE"/>
+<g u="76" x="0" y="7" w="5" d="BwRBA0EDQQNBA0EDQQNE"/>
+<g u="77" x="0" y="7" w="6" d="BwVBA0MBRAFDwwD/AELDAP8AQgNCA0E"/>
+<g u="78" x="0" y="7" w="6" d="BwVBA0MCQwJCwwD/AEICQwJDA0E"/>
+<g u="79" x="0" y="7" w="5" d="BwQBQsIA/wJCAkICQgJCAsL/AEIB"/>
+<g u="80" x="0" y="7" w="5" d="BwRDwgD/AkICRMIA/wNBA0ED"/>
+<g u="81" x="0" y="7" w="5" d="BwQBQsIA/wJCAkICQgJCwgD/AsP/AP8"/>
+<g u="82" x="0" y="7" w="5" d="BwRDwgD/AkICRMIA/wJCAkICQQ"/>
+<g u="83" x="0" y="7" w="5" d="BwQBQsIA/wJCBEIEQgLC/wBCAQ"/>
+<g u="84" x="0" y="7" w="6" d="BwVFAkEEQQRBBEEEQQRBAg"/>
+<g u="85" x="0" y="7" w="5" d="BwRBAkICQgJCAkICQgLC/wBCAQ"/>
+<g u="86" x="0" y="7" w="6" d="BwVBA0IDQgPF/wD/AP8Cw/8A/wNBBEEC"/>
+<g u="87" x="0" y="7" w="6" d="BwVBA0IDQgNCwwD/AELIAP8A/wD/AP8CxP8A/wA"/>
+<g u="88" x="0" y="7" w="6" d="BwVBA0IDxf8A/wD/A0EDxf8A/wD/A0IDQQ"/>
+<g u="89" x="0" y="7" w="6" d="BwVBA0IDxf8A/wD/A0EEQQRBBEEC"/>
+<g u="90" x="0" y="7" w="5" d="BwREA0ECQQJBAkEDQQNE"/>
+<g u="91" x="0" y="7" w="3" d="BwJDyQD/AP8A/wD/AEI"/>
+<g u="92" x="0" y="7" w="4" d="BwNBAkEDQQJBAkEDQQJB"/>
+<g u="93" x="0" y="7" w="3" d="BwJCyQD/AP8A/wD/AEM"/>
+<g u="94" x="0" y="7" w="4" d="AgPGAP8A/wD/"/>
+<g u="95" x="0" y="1" w="4" d="AQND"/>
+<g u="96" x="0" y="9" w="3" d="AgJBAkE"/>
+<g u="97" x="0" y="5" w="5" d="BQQBQgTC/wBEAsL/AEM"/>
+<g u="98" x="0" y="7" w="5" d="BwRBA0EDQ8IA/wJCAkICRAE"/>
+<g u="99" x="0" y="5" w="5" d="BQQBQsIA/wJCA0ECwv8AQgE"/>
+<g u="100" x="0" y="7" w="5" d="BwQDQQPC/wBEAkICQgLC/wBD"/>
+<g u="101" x="0" y="5" w="5" d="BQQBQsIA/wJGBEM"/>
+<g u="102" x="0" y="7" w="4" d="BwMBQwJBAkQCQQJBAg"/>
+<g u="103" x="0" y="5" w="5" d="BwQBRAJCAkICwv8AQwPC/wBCAQ"/>
+<g u="104" x="0" y="7" w="5" d="BwRBA0EDQ8IA/wJCAkICQgJB"/>
+<g u="105" x="0" y="6" w="2" d="BgHC/wBE"/>
+<g u="106" x="0" y="6" w="3" d="BwLCAP8Dxv8A/wD/AEIB"/>
+<g u="107" x="0" y="7" w="5" d="BwRBA0EDQQJCwwD/AEICxf8A/wD/AkE"/>
+<g u="108" x="0" y="6" w="2" d="BgFG"/>
+<g u="109" x="0" y="5" w="6" d="BQVCxwD/AP8A/wBCwwD/AELDAP8AQsQA/wD/"/>
+<g u="110" x="0" y="5" w="5" d="BQRDwgD/AkICQgJCAkE"/>
+<g u="111" x="0" y="5" w="5" d="BQQBQsIA/wJCAkICwv8AQgE"/>
+<g u="112" x="0" y="5" w="5" d="BwRDwgD/AkICQgJEwgD/A0ED"/>
+<g u="113" x="0" y="5" w="5" d="BwQBRAJCAkICwv8AQwNBA0E"/>
+<g u="114" x="0" y="5" w="4" d="BQPC/wBDwgD/AkECQQI"/>
+<g u="115" x="0" y="5" w="4" d="BQMBQwNBA0MB"/>
+<g u="116" x="0" y="7" w="3" d="BwLE/wD/AEPEAP8A/wJB"/>
+<g u="117" x="0" y="5" w="5" d="BQRBAkICQgJCAsL/AEM"/>
+<g u="118" x="0" y="5" w="5" d="BQRBAkICQgLF/wD/AP8Cwv8A"/>
+<g u="119" x="0" y="5" w="6" d="BQVBA0LDAP8AQsMA/wBCyQD/AP8A/wD/AA"/>
+<g u="120" x="0" y="5" w="5" d="BQRBAkICwv8AQsIA/wJCAkE"/>
+<g u="121" x="0" y="5" w="5" d="BgRBAkICQgLF/wD/AP8Cwv8AQgI"/>
+<g u="122" x="0" y="5" w="4" d="BQNDAsX/AP8A/wJD"/>
+<g u="123" x="0" y="7" w="4" d="BwMCw/8A/wLC/wBCAkECQQNB"/>
+<g u="124" x="0" y="7" w="2" d="BwFH"/>
+<g u="125" x="0" y="7" w="4" d="BwNBA0ECQQJCwgD/AsP/AP8C"/>
+<g u="126" x="0" y="6" w="5" d="AgTDAP8AQsMA/wA"/>
+</kbits>
