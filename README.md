@@ -8,6 +8,8 @@ The font has been created to be used as main UI font in
 
 ![Screenshot](doc/screenshot.png)
 
+![Screenshot 2](doc/screenshot2.png)
+
 ## Character coverage
 
 | Script                    | Unicode range |
